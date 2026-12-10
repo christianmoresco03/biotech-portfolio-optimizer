@@ -1,10 +1,12 @@
 # BioPortfolio
 
-### Smarter capital allocation for pharmaceutical innovation
-
-**[Explore the Live Demo →](https://christianmoresco03.github.io/biotech-portfolio-optimizer/)**
-
 [![BioPortfolio Preview](bioportfolio-preview.png)](https://christianmoresco03.github.io/biotech-portfolio-optimizer/)
+
+<p align="center">
+  <a href="https://christianmoresco03.github.io/biotech-portfolio-optimizer/">
+    <strong>Explore the Live Demo →</strong>
+  </a>
+</p>
 
 ---
 
