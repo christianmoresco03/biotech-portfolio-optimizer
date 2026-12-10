@@ -1,137 +1,124 @@
 # BioPortfolio
 
-### Biotech Pipeline Capital Allocation & Portfolio Optimization
+### Smarter capital allocation for pharmaceutical innovation
 
-**Live App:** [Open BioPortfolio]
-https://biotech-portfolio-optimizer-gr3jtng3wr3kxfv39mwkwt.streamlit.app/
-
-BioPortfolio is an interactive decision-support prototype designed to help early-stage biotech companies structure capital-allocation decisions across multiple development programs.
-
-The project addresses a common strategic challenge in biotech: a company may have several promising assets in its pipeline, but limited capital to advance all of them simultaneously.
-
-BioPortfolio provides a transparent framework to evaluate individual assets, compare their risk-adjusted attractiveness, and identify a portfolio of programs that best fits the company's available capital, time horizon and strategic priorities.
+**[Explore the Live Demo →](https://christianmoresco03.github.io/biotech-portfolio-optimizer/)**
 
 ---
 
-## Project Origin
+## About BioPortfolio
 
-BioPortfolio originated as an entrepreneurial university project developed with a classmate to explore whether a simple decision-support tool could help early-stage biotech companies structure pipeline capital-allocation decisions.
+BioPortfolio is an interactive financial decision-support platform designed to help biotechnology and pharmaceutical companies evaluate drug development programs, prioritize R&D investments and allocate limited capital under uncertainty.
 
-The initial objective was to develop the concept into a potential startup. The project was therefore used as an early prototype while we explored external funding opportunities and startup competitions.
+The project combines financial valuation, clinical development risk and portfolio optimization to support more informed strategic investment decisions.
 
-Although the venture was not ultimately pursued further, the prototype was subsequently developed into a more complete analytical project combining financial analysis, strategic decision-making and portfolio optimization.
+## The Problem
 
-The objective of BioPortfolio is not to predict which drugs will succeed, but to provide a transparent framework for structuring difficult resource-allocation decisions under uncertainty.
+Biotechnology and pharmaceutical companies face significant challenges when allocating capital across their development pipelines:
 
----
+- Limited financial resources and competing investment opportunities.
+- High uncertainty throughout clinical development.
+- Long development timelines and substantial capital requirements.
+- Difficulty comparing programs with different risk-return profiles.
 
-## Problem
-
-Biotech companies often manage several drug-development programs at the same time.
-
-Each program may differ in:
-
-- development stage
-- probability of success
-- capital required to reach the next milestone
-- time to the next milestone
-- expected value uplift
-- strategic relevance
-
-When capital is limited, management must decide which programs should receive additional funding, which should remain conditional opportunities, and which should be deprioritized.
-
-BioPortfolio structures this decision using a transparent, data-driven framework.
-
----
+BioPortfolio addresses these challenges by bringing financial analysis and strategic capital allocation into a single, intuitive platform.
 
 ## How It Works
 
-The application follows a five-step workflow.
+### 01 — Drug Pipeline
 
-### 1. Portfolio Input
+- Explore a fictional pharmaceutical pipeline through the interactive demo.
+- Import your own pipeline using Excel or CSV files.
+- Add and edit drug development programs manually.
+- Evaluate each program through risk-adjusted net present value (rNPV).
 
-Users can:
+### 02 — Capital Allocation
 
-- explore a predefined sample biotech portfolio
-- manually enter their own pipeline
-- upload portfolio data through Excel or CSV
+- Define the available R&D budget.
+- Select the investment horizon.
+- Choose between Conservative, Balanced and Growth strategies.
+- Identify the portfolio that maximizes risk-adjusted value within the selected constraints.
+- Visualize capital allocation and future funding requirements.
 
-### 2. Asset Analysis
+### 03 — Recommendations
 
-BioPortfolio evaluates each pipeline asset independently before considering portfolio-level constraints.
+- Identify which development programs to fund, defer or reconsider.
+- Understand the financial rationale behind each recommendation.
+- Explore alternative budget scenarios.
+- Assess the impact of different capital allocation decisions.
 
-For each program, the model calculates key financial and strategic metrics such as:
+## Financial Methodology
 
-- Value Uplift
-- Expected Value Creation
-- Capital Efficiency
-- Priority Score
+### Risk-Adjusted Net Present Value (rNPV)
 
-The Priority Score combines multiple factors, including probability of success, strategic fit, time to the next milestone and development stage, to provide a comparable measure of asset attractiveness.
+Each development program is evaluated by considering:
 
-This allows users to understand which programs appear stronger on a standalone basis before moving to the portfolio-allocation decision.
+- Probability of reaching regulatory approval.
+- Estimated commercial value at launch.
+- Remaining development costs.
+- Expected time to commercialization.
+- Discount rate.
 
-### 3. Portfolio Optimization
+The model calculates the present value of probability-weighted commercial value and subtracts the present value of expected remaining development costs.
 
-Once the individual assets have been assessed, BioPortfolio evaluates which programs should receive capital at portfolio level.
+Development costs are assumed to be distributed evenly over the remaining years to launch and adjusted for the probability that development is still ongoing.
 
-Management defines:
+### Portfolio Optimization
 
-- available pipeline capital
-- investment time horizon
-- strategy profile: Conservative, Balanced or Growth
+BioPortfolio identifies the combination of eligible development programs that maximizes total risk-adjusted NPV within the available investment budget and selected funding horizon.
 
-The selected strategy changes the relative importance assigned to different financial, risk and strategic factors.
+The model considers capital constraints, clinical development risk and strategic reserve requirements.
 
-The model then generates an Optimization Score for each asset and checks whether it clears the relevant investment hurdle.
+Programs are funded on an all-or-nothing basis within the selected funding horizon. Capital may remain unallocated when additional investments do not improve the portfolio.
 
-Among the eligible assets, BioPortfolio identifies the strongest feasible portfolio while respecting the available capital and time constraints.
+### Investment Strategies
 
-The optimizer can classify each asset as:
+| Strategy | Minimum Approval Probability | Capital Reserve |
+|---|---:|---:|
+| Conservative | 25% | 10% |
+| Balanced | 10% | 5% |
+| Growth | No minimum | 0% |
 
-- Fund
-- Conditional Fund
-- Deprioritize
-- Outside Horizon
+These thresholds represent illustrative modelling assumptions rather than established industry standards.
 
-The model does not attempt to use all available capital automatically. If the remaining assets are not sufficiently attractive, capital can remain unallocated as Strategic Reserve.
+## Project Origin
 
-### 4. Portfolio Insights
+BioPortfolio originated as an entrepreneurial project developed by two Bocconi University students with a shared interest in finance, innovation and the pharmaceutical industry.
 
-The Portfolio Insights section translates the optimization output into a concise management view.
+The initial objective was to explore how financial decision-support tools could help emerging biotechnology companies evaluate investment opportunities and allocate scarce resources more effectively.
 
-It highlights:
+Originally developed using Python and Streamlit, BioPortfolio subsequently evolved into a more comprehensive and interactive web-based platform, combining financial modelling with an intuitive user experience.
 
-- portfolio structure
-- capital deployed and strategic reserve
-- capital concentration
-- key risks and trade-offs
-- conditional opportunities
-- factors that could potentially change the recommendation
+The project remains an independent entrepreneurial prototype.
 
-The objective is to help users interpret the recommended allocation rather than simply repeat the optimization results.
+## Technology
 
-### 5. Methodology
+- React
+- JavaScript
+- HTML & CSS
+- Client-side financial modelling
+- Portfolio optimization
+- Excel and CSV data processing
+- GitHub Pages
 
-The methodology section explains the scoring framework, investment hurdles, optimization logic and model limitations.
+The platform runs directly in the browser without requiring a backend or software installation.
+
+## Co-founders
+
+### Christian Moresco
+
+MSc in Finance student at Bocconi University, with previous professional experience in M&A at Broletto Corporate Advisory and Audit at KPMG.
+
+### Andrea Guglielmini
+
+MSc in Economics and Social Sciences student at Bocconi University, with previous experience as an Economic Research Analyst at Unipol.
+
+## Disclaimer
+
+BioPortfolio is an independent financial decision-support prototype. Its methodology has not been clinically or commercially validated.
+
+Results are intended to support, not replace, clinical, scientific and strategic judgment and do not constitute investment advice.
 
 ---
 
-## Portfolio Logic
-
-```text
-Asset Inputs
-    ↓
-Asset-Level Metrics
-    ↓
-Priority Score
-    ↓
-Strategy Profile
-    ↓
-Optimization Score
-    ↓
-Investment Hurdle
-    ↓
-Portfolio Selection
-    ↓
-Fund / Conditional Fund / Deprioritize / Outside Horizon
+**BioPortfolio — Where financial strategy meets pharmaceutical innovation.**
