@@ -4,6 +4,8 @@
 
 **[Explore the Live Demo →](https://christianmoresco03.github.io/biotech-portfolio-optimizer/)**
 
+[![BioPortfolio Preview](bioportfolio-preview.png)](https://christianmoresco03.github.io/biotech-portfolio-optimizer/)
+
 ---
 
 ## About BioPortfolio
