@@ -103,6 +103,15 @@ The project remains an independent entrepreneurial prototype.
 
 The platform runs directly in the browser without requiring a backend or software installation.
 
+### Repository Structure
+
+- `index.html` — Current interactive web platform.
+- `app/`, `src/`, `data/` — Original Python and Streamlit prototype.
+- `requirements.txt` — Dependencies for the original prototype.
+
+The original implementation has been preserved to document
+the evolution of BioPortfolio.
+
 ## Co-founders
 
 ### Christian Moresco
