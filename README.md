@@ -83,7 +83,7 @@ These thresholds represent illustrative modelling assumptions rather than establ
 
 ## Project Origin
 
-BioPortfolio originated as an entrepreneurial project developed by two Bocconi University students with a shared interest in finance, innovation and the pharmaceutical industry.
+BioPortfolio originated as an entrepreneurial project developed by three co-founders with a shared interest in finance, innovation and the pharmaceutical industry.
 
 The initial objective was to explore how financial decision-support tools could help emerging biotechnology companies evaluate investment opportunities and allocate scarce resources more effectively.
 
@@ -109,18 +109,7 @@ The platform runs directly in the browser without requiring a backend or softwar
 - `app/`, `src/`, `data/` — Original Python and Streamlit prototype.
 - `requirements.txt` — Dependencies for the original prototype.
 
-The original implementation has been preserved to document
-the evolution of BioPortfolio.
-
-## Co-founders
-
-### Christian Moresco
-
-MSc in Finance student at Bocconi University, with previous professional experience in M&A at Broletto Corporate Advisory and Audit at KPMG.
-
-### Andrea Guglielmini
-
-MSc in Economics and Social Sciences student at Bocconi University, with previous experience as an Economic Research Analyst at Unipol.
+The original implementation has been preserved to document the evolution of BioPortfolio.
 
 ## Disclaimer
 
