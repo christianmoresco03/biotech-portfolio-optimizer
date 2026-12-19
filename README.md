@@ -119,4 +119,4 @@ Results are intended to support, not replace, clinical, scientific and strategic
 
 ---
 
-**BioPortfolio — Where financial strategy meets pharmaceutical innovation.**
+**BioPortfolio - Where financial strategy meets pharmaceutical innovation.**
