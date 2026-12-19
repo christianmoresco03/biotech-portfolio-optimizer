@@ -25,14 +25,14 @@ BioPortfolio addresses these challenges by bringing financial analysis and strat
 
 ## How It Works
 
-### 01 — Drug Pipeline
+### 01 - Drug Pipeline
 
 - Explore a fictional pharmaceutical pipeline through the interactive demo.
 - Import your own pipeline using Excel or CSV files.
 - Add and edit drug development programs manually.
 - Evaluate each program through risk-adjusted net present value (rNPV).
 
-### 02 — Capital Allocation
+### 02 - Capital Allocation
 
 - Define the available R&D budget.
 - Select the investment horizon.
@@ -40,7 +40,7 @@ BioPortfolio addresses these challenges by bringing financial analysis and strat
 - Identify the portfolio that maximizes risk-adjusted value within the selected constraints.
 - Visualize capital allocation and future funding requirements.
 
-### 03 — Recommendations
+### 03 - Recommendations
 
 - Identify which development programs to fund, defer or reconsider.
 - Understand the financial rationale behind each recommendation.
